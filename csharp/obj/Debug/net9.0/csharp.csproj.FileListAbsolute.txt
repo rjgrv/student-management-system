@@ -1,0 +1,14 @@
+C:\Users\rajga\Documents\csharp\csharp\bin\Debug\net9.0\csharp.exe
+C:\Users\rajga\Documents\csharp\csharp\bin\Debug\net9.0\csharp.deps.json
+C:\Users\rajga\Documents\csharp\csharp\bin\Debug\net9.0\csharp.runtimeconfig.json
+C:\Users\rajga\Documents\csharp\csharp\bin\Debug\net9.0\csharp.dll
+C:\Users\rajga\Documents\csharp\csharp\bin\Debug\net9.0\csharp.pdb
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.AssemblyInfoInputs.cache
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.AssemblyInfo.cs
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.csproj.CoreCompileInputs.cache
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.dll
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\refint\csharp.dll
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.pdb
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\csharp.genruntimeconfig.cache
+C:\Users\rajga\Documents\csharp\csharp\obj\Debug\net9.0\ref\csharp.dll
